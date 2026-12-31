@@ -1,5 +1,14 @@
 
 
+
+## Configurations used for Legacy DB on EC2
+ 1. EC2 Instance type - t3a micro with Ubuntu Linux OS
+ 2. Storage volume attached -> 10GB size
+ 3. No static public IP added
+ 4. Installed Docker, Docker Compose v2 
+
+
+
 ## Ingesting Data into AWS EC2 ( to simulate legacy system with only DB access, no api's )
 
  1. Download the data set from the source ( data/source/data.txt )
@@ -10,4 +19,6 @@
  6. Run the cmd -> python ./scripts/ingest_legacy_data.py
 
 
- 
+
+
+
