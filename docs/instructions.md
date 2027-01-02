@@ -6,6 +6,7 @@
  2. Storage volume attached -> 10GB size
  3. No static public IP added
  4. Installed Docker, Docker Compose v2 
+ 5. Security Group attached with port 22 ssh and port 1433 TCP for DB expose with only my system's IP
 
 
 
